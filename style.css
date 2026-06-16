@@ -1,0 +1,278 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+
+  button {
+    padding: 10px 50px;
+    background-color: coral;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+  }
+  .headerNav {
+    display: flex;
+    gap: 20px;
+  }
+  a {
+    font-family: DM Sans;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -0.47px;
+    text-decoration: none;
+  }
+}
+.hero {
+  display: flex;
+  margin: 140px;
+  justify-content: space-between;
+  align-items: center;
+
+  h1 {
+    font-family: 700;
+    font-size: 80px;
+    line-height: 77px;
+    letter-spacing: -2.5px;
+  }
+  p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -0.63px;
+    color: #696871;
+    padding: 40px 0;
+  }
+}
+.footer {
+  margin: 5px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+}
+.title {
+  display: flex;
+}
+.index {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 150px;
+
+  p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -0.63px;
+    padding: 40px 0;
+    color: #696871;
+  }
+  a {
+    text-decoration: none;
+  }
+}
+.metrics {
+  display: flex;
+  margin: 140px;
+  justify-content: space-between;
+  align-items: center;
+
+  h1 {
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 30px;
+    align-items: center;
+  }
+  p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -0.63px;
+    color: #696871;
+    padding: 40px 0;
+  }
+  a {
+    text-decoration: none;
+  }
+}
+.cards {
+  text-align: center;
+  display: flex;
+  justify-content: space-around;
+  margin: 50px 0;
+  .block {
+    h1 {
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 36px;
+      letter-spacing: -0.75px;
+    }
+  }
+  p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.75px;
+    color: #696871;
+    padding: 40px 0;
+  }
+}
+.plan {
+  display: flex;
+  justify-content: space-between;
+  margin: 50px 0;
+  color: white;
+
+  button {
+    border: none;
+    padding: 20px 60px;
+  }
+  .btns {
+    background: #f7f7fb;
+    width: 344px;
+    height: 65px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding-left: 5px;
+  }
+
+  h1 {
+    color: black;
+  }
+  .leftbtn {
+    background-color: #5454d4;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    color: white;
+  }
+  .rainbtn {
+    background-color: #f7f7fb;
+    color: black;
+  }
+}
+
+.premium {
+  width: 376px;
+  height: 473px;
+  background: #ff7143;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+
+  h1 {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 56px;
+    letter-spacing: -1.03px;
+    text-align: center;
+  }
+
+  h3 {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 50px;
+    letter-spacing: -0.53px;
+  }
+
+  button {
+    background: #9F3919;
+    width: 305px;
+    height: 60px;
+    color: white;
+    border: none;
+  }
+}
+
+.starter {
+  width: 330px;
+  height: 441px;
+  background: #f8f8f8;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+
+  h1 {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 56px;
+    letter-spacing: -1.03px;
+    text-align: center;
+  }
+
+  h3 {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 50px;
+    letter-spacing: -0.53px;
+    text-align: center;
+  }
+  button {
+    background: #FFFFFF;
+    width: 285px;
+    height: 60px;
+    color: #5454D4;
+    border: none;
+  }
+}
+
+.enterprise {
+  width: 330px;
+  height: 441px;
+  background: #F8F8F8;
+
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+
+  h1 {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 56px;
+    letter-spacing: -1.03px;
+    text-align: center;
+  }
+  h3 {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 50px;
+    letter-spacing: -0.53px;
+    text-align: center;
+  }
+
+  button {
+    background: #FFFFFF;
+    width: 285px;
+    height: 60px;
+    color: #5454D4;
+    border: none;
+    
+  }
+}
+
+.free {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  border: none;
+}
